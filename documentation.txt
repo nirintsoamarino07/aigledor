@@ -1,0 +1,9 @@
+Environnement : 
+- wildfly-10/tomcat ( serveur d'application )
+- ant
+- java8
+
+Configurations : 
+- apj.properties pour le base de données
+- build-aigledor.xml -> deploy.dir à changer
+
