@@ -1,0 +1,19 @@
+<component name="libraryTable">
+  <library name="lib2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/apj-core2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/ojdbc6-11.jar!/" />
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/apj-core.jar!/" />
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/artisanat-ejb.jar!/" />
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/httpmime-4.3.jar!/" />
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/httpclient-4.3.4.jar!/" />
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/htmlcomponent.jar!/" />
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/core-2.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/barcode4j-2.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/javase-2.2.jar!/" />
+      <root url="jar://$PROJECT_DIR$/aigledor/codebar-generator/lib/httpcore-4.3.2.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

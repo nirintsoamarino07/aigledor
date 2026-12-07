@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="aigledor2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/aigledor/aigledor.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
