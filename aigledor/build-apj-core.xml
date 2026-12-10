@@ -1,0 +1,62 @@
+<project name="apj-core" default="build" basedir=".">
+    <property name="src.dir" value="${basedir}/apj-core"/>
+    <property name="classes.dir" value="${basedir}/build-file/apj-core_classes"/>
+    <property name="dist.dir" value="${basedir}/build-file/apj-core_dist"/>
+    <property name="lib.dir" value="${basedir}/build-file/lib"/>
+    <property name="backup.dir" value="${lib.dir}/backups"/>
+    <property name="jar.name" value="apj-core.jar"/>
+    <property name="source.file" value="affichage/PageRecherche.java"/>
+
+    <tstamp>
+        <format property="build.timestamp" pattern="yyyyMMdd-HHmmss"/>
+    </tstamp>
+
+    <path id="classpath">
+        <fileset dir="${lib.dir}">
+            <include name="**/*.jar"/>
+            <exclude name="apj-core2.jar"/>
+        </fileset>
+        <pathelement location="${basedir}/build-file/socobis_war/WEB-INF/lib/socobis-ejb.jar"/>
+    </path>
+
+    <target name="clean">
+        <delete dir="${classes.dir}"/>
+        <delete dir="${dist.dir}"/>
+    </target>
+
+    <target name="compile" depends="clean">
+        <mkdir dir="${classes.dir}"/>
+        <javac srcdir="${src.dir}"
+               destdir="${classes.dir}"
+               includes="${source.file}"
+               sourcepath=""
+               source="8"
+               target="8"
+               encoding="ISO-8859-1"
+               debug="on"
+               includeantruntime="false"
+               classpathref="classpath"/>
+    </target>
+
+    <target name="build" depends="compile">
+        <mkdir dir="${dist.dir}"/>
+        <copy file="${lib.dir}/${jar.name}"
+              tofile="${dist.dir}/${jar.name}"
+              overwrite="true"/>
+        <jar destfile="${dist.dir}/${jar.name}"
+             basedir="${classes.dir}"
+             update="true"/>
+        <echo>Built ${dist.dir}/${jar.name}</echo>
+    </target>
+
+    <target name="install" depends="build">
+        <mkdir dir="${backup.dir}"/>
+        <copy file="${lib.dir}/${jar.name}"
+              tofile="${backup.dir}/${jar.name}.${build.timestamp}.bak"
+              failonerror="true"/>
+        <copy file="${dist.dir}/${jar.name}"
+              tofile="${lib.dir}/${jar.name}"
+              overwrite="true"/>
+        <echo>Installed ${lib.dir}/${jar.name}</echo>
+    </target>
+</project>

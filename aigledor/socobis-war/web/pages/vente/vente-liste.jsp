@@ -164,6 +164,7 @@
     String[] colonneLien = {"id"};
     String[] enteteRecap = {"","Nombres","Somme des montants TTC","Somme des montants pay&eacute;s","Somme des montants restants","Somme TTC (Ar)","Somme pay&eacute; (Ar)","Somme restant (Ar)"};
     pr.getTableauRecap().setLibeEntete(enteteRecap);
+
     pr.getTableau().setLien(lienTableau);
     pr.getTableau().setColonneLien(colonneLien);
     pr.getTableau().setLibelleAffiche(libEnteteAffiche);
